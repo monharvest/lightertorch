@@ -1056,3 +1056,33 @@ ranks 6.1 with 989 impressions but only 3 clicks, so this pass is title/meta plu
   (third party). Zippo 4 oz fluid `B071LFFN5V` is buyable again, but only from a third-party seller,
   so the gift-set swap stays for now.
 - Ubersuggest signed out in the box browser; no keyword check this session (no new draft).
+
+### 2026-11-12 — Thursday session: butane torch refill post
+**Branch `session-2026-11-12` (local, not pushed).**
+- Ubersuggest (box browser): signed in. SEO score 99, 264 organic keywords, 122 organic traffic.
+  Tracked: best distance flashlight #52, best cheap torch #82, what is inside lighters #87, 3 not ranked.
+- localhost:3000 dashboard was down, so no GSC numbers this session.
+- Keyword Ideas (US, 2026-11-12): how to refill butane torch lighter 2.9K/SD 38; refill a butane
+  torch lighter 2.4K/SD 44; butane torch lighter refill 1.9K/SD 47 (CPC $0.68); butane torch lighter
+  fuel 170/SD 35; butane torch refill can 110/SD 23; butane torch lighter repair kit 50. Long tails:
+  not working after refill, not refilling, refill torch lighter with butane. A YouTube video ranks #4.
+- New post `/how-to-refill-a-butane-torch-lighter/`, "How to Refill a Butane Torch Lighter (Steps +
+  Fixes)", ~1,800 words, How-to Guides. Torch-specific so it doesn't compete with
+  `/filling-up-a-gas-lighter/`: why jets clog, fuel (5x/7x vs maker wording), 8 steps (lock, minimum,
+  bleed, both upside down, ~5 s bursts, burp and top up, wait 2–4 min, set flame), nozzle/adapter fit,
+  full and overfilling (Colibri 85% rule), after-refill troubleshooting table, jet cleaning, safety
+  (sink, daylight flame, 10 s rule, TSA ban), 9 FAQs. Text links only: one Amazon search link
+  (5x refined butane), no prices.
+- Sources (each fetched 2026-11-12): kb.zippo.com/butane-lighter-inserts; colibri.com/pages/how-to-lighters;
+  xikar.com/pages/xikar-how-to; blazerproducts.com/butane.html; blazer.nl FAQ (answers_faqs.htm);
+  Blazer Products' Stingray refill video on YouTube (uir2xnG09AA); TSA torch lighter page.
+- Hero: `2026/08/butane-jet-torch-flame-workbench.webp` (unused since the legacy-post merge, not
+  the hero of any other post).
+- Links in: filling-up-a-gas-lighter (torch section), fixing-a-lighter (Problem 2),
+  butane-vs-lighter-fluid-zippo-insert (vapor-lock section). Added to the Lighters menu's "Refill and
+  repair" column in `src/lib/topics.ts` (needed: the slug contains "torch", so `topicOf()` would
+  otherwise file it under Flashlights). That column now has 5 entries.
+- Build passes, 51 pages; 4,597 internal links and anchors resolve; all Amazon links tagged.
+- Holiday stock check: (pending)
+- Open: check the 5-entry menu column on desktop and phone; request indexing for the new URL once
+  live; `/filling-up-a-gas-lighter/` still uses UK "vapour" in 3 places (US English rule).
