@@ -22,10 +22,10 @@ Most "the refill didn't work" complaints come from skipping one of three things:
 
 ## How to Refill a Butane Lighter, Step by Step
 
-1. **Pick a safe spot.** Let the lighter cool if you've just used it, and work by an open window or outdoors, away from flames, pilot lights and cigarettes. Butane vapour is heavier than air and settles.
+1. **Pick a safe spot.** Let the lighter cool if you've just used it, and work by an open window or outdoors, away from flames, pilot lights and cigarettes. Butane vapor is heavier than air and settles.
 2. **Turn the flame adjuster to minimum.** It's usually marked **+/−**. Starting low stops the first flame from flaring up at you.
 3. **Bleed the tank.** Point the valve away from your face and press it down with the screwdriver. Old fuel and trapped air hiss out. Keep pressing until the hissing stops completely. The escaping gas is very cold, so keep it off your skin.
-4. **Turn both upside down.** Hold the lighter with the valve facing up, and turn the butane can upside down above it. The can has to be inverted to deliver liquid fuel; upright, it mostly pushes vapour. There's no need to shake it, because butane is its own propellant.
+4. **Turn both upside down.** Hold the lighter with the valve facing up, and turn the butane can upside down above it. The can has to be inverted to deliver liquid fuel; upright, it mostly pushes vapor. There's no need to shake it, because butane is its own propellant.
 5. **Fill in short bursts.** Press the nozzle straight down onto the valve, firmly, for 5–6 seconds. Pause, then give it one or two more bursts. When fuel starts spitting back out around the nozzle, the tank is full.
 6. **Wipe it dry.** Wipe any spilled butane off the lighter and your hands, and let the rest evaporate.
 7. **Wait at least two minutes.** Filling chills the tank sharply, and cold butane won't vaporize properly. In a cold room, give it five.
@@ -81,7 +81,7 @@ No. BIC says all of its lighters are [designed to be non-refillable](https://nam
 
 **How long should you wait after filling a butane lighter?** At least two minutes, and longer in a cold room. The refill chills the tank, and the fuel has to warm up before it vaporizes properly.
 
-**Why won't my lighter work after I filled it?** Usually one of three things: you lit it before it warmed up, the can was held upright so it delivered vapour instead of liquid, or air is trapped in the tank. Wait, then if needed bleed it completely and refill with the can upside down.
+**Why won't my lighter work after I filled it?** Usually one of three things: you lit it before it warmed up, the can was held upright so it delivered vapor instead of liquid, or air is trapped in the tank. Wait, then if needed bleed it completely and refill with the can upside down.
 
 **Do you have to bleed a lighter before refilling?** It's the best habit. Bleeding clears out trapped air, which is the most common reason a freshly filled lighter only sparks. It takes about ten seconds.
 

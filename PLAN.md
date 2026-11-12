@@ -1083,6 +1083,11 @@ ranks 6.1 with 989 impressions but only 3 clicks, so this pass is title/meta plu
   repair" column in `src/lib/topics.ts` (needed: the slug contains "torch", so `topicOf()` would
   otherwise file it under Flashlights). That column now has 5 entries.
 - Build passes, 51 pages; 4,597 internal links and anchors resolve; all Amazon links tagged.
-- Holiday stock check: (pending)
+- Holiday stock check (Amazon US, box browser, 2026-11-12): all 10 /dp/ picks on the gift guide and
+  roundup buyable. Low stock: Zippo Red Border `B001E5FLWW` (4 left, Forza Sports), Zippo Armor brass
+  `B0007RX59O` (17 left, Stealth Rabbit). Lumen Tactical sells the Fenix/Nitecore picks (ships from Amazon).
+  Zippo 4 oz fluid `B071LFFN5V` buyable, still only third party (Eagle Dist). PD36 TAC `B096YJZG81` still
+  "Currently unavailable".
+- Fixed 3x "vapour" -> "vapor" on /filling-up-a-gas-lighter/ (US English rule).
 - Open: check the 5-entry menu column on desktop and phone; request indexing for the new URL once
   live; `/filling-up-a-gas-lighter/` still uses UK "vapour" in 3 places (US English rule).
