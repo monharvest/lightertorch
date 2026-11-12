@@ -51,6 +51,8 @@ The jet is partially blocked. This is nearly always down to fuel quality: cheap 
 - Refill with **5x-refined butane** from then on. The price difference over a year is trivial compared with the lighters it saves.
 - On a multi-jet torch lighter, one dead jet out of three is the same problem — clean all of them.
 
+If the trouble started right after a refill, work through [how to refill a butane torch lighter](/how-to-refill-a-butane-torch-lighter/) first: air in the tank and cold fuel cause the same symptoms.
+
 ### Problem 3: No spark at all
 
 On a piezo lighter, the button should give a firm *click* you feel through your thumb. If it clicks properly but produces no visible arc, the electrode wire has usually come loose or its insulation has failed — which is also the cause of the [zap some gas lighters give you](/lighter-cause-a-shock/). That's a replace-it fault, not a repair-it one. If the igniter in a dead lighter still clicks and sparks, it can be reused as a [homemade spark lighter for a gas stove](/make-a-gas-lighter-at-home/).

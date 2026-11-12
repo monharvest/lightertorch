@@ -50,6 +50,8 @@ A jet or torch lighter fills exactly the same way: same valve, same inverted can
 - **Fuel quality matters more.** A torch's jet orifice is tiny, so it clogs faster on cheap fuel. Stick to refined butane.
 - **Lock it first.** Many [torch lighters](https://www.amazon.com/s?k=refillable+butane+torch+lighter&tag=lightertorch-20) have an ignition lock. Engage it before you fill, so the trigger can't fire while you're handling a lighter full of fresh fuel.
 
+For nozzle fit, multi-jet models and sputtering after a refill, see [how to refill a butane torch lighter](/how-to-refill-a-butane-torch-lighter/).
+
 ## Refilling a Zippo
 
 It depends on which insert is inside.

@@ -99,6 +99,8 @@ Nearly every "my butane insert won't light" complaint is **vapor lock** — trap
 
 If it still will not light, check the **ignition wire position**. Zippo specifies it should sit at a 90-degree angle on the single torch, and between the burners on the double torch. A wire knocked out of place produces a spark that never reaches the gas.
 
+The same refill routine works for standalone torch lighters; our [butane torch lighter refill guide](/how-to-refill-a-butane-torch-lighter/) covers nozzle fit, multi-jet heads and other fixes.
+
 Two more causes worth ruling out: **unrefined butane** clogging the valve (use Zippo or Ronson), and simple **cold** — warm the insert in your hand for a minute before blaming it. For non-Zippo butane lighters showing the same symptoms, see [fixing a lighter](/fixing-a-lighter/), and read our [safety guide](/can-a-zippo-explode/) before doing any of this near a flame.
 
 ## FAQ

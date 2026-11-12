@@ -96,6 +96,7 @@ export const TOPICS: TopicDef[] = [
 				links: [
 					['how-to-refill-a-zippo-lighter', 'Refill a Zippo'],
 					['filling-up-a-gas-lighter', 'Refill a butane lighter'],
+					['how-to-refill-a-butane-torch-lighter', 'Refill a torch lighter'],
 					['fixing-a-lighter', "Lighter won't light"],
 					['zippo-repairs-how-to-take-care-of-your-zippo-lighter-and-find-replacement-parts', 'Zippo repair guide'],
 				],
