@@ -8,7 +8,7 @@ categories: ['How-to Guides', 'Safety Tips']
 tags: ['DIY lighter', 'homemade lighter', 'piezo igniter', 'gas stove', 'fire starting']
 ---
 
-**Quick answer:** The safest homemade lighter is a **fuel-free spark lighter** for a gas stove. Take the piezo igniter out of an empty push-button lighter (or buy a [replacement piezo igniter](https://www.amazon.com/s?k=piezo+igniter+push+button&tag=lightertorch-20)), mount it in a short length of plastic pipe, and wire it to two metal tips a few millimetres apart. Each press throws a spark that lights the stove's gas. For starting a fire outdoors, a **9-volt battery and fine steel wool** makes a glowing ember in seconds. What you shouldn't build is anything that stores fuel.
+**Quick answer:** The safest homemade lighter is a **fuel-free spark lighter** for a gas stove. Take the piezo igniter out of an empty push-button lighter (or buy a [replacement piezo igniter](https://www.amazon.com/s?k=piezo+igniter+push+button&tag=lightertorch-20)), mount it in a short length of plastic pipe, and wire it to two metal tips a few millimeters apart. Each press throws a spark that lights the stove's gas. For starting a fire outdoors, a **9-volt battery and fine steel wool** makes a glowing ember in seconds. What you shouldn't build is anything that stores fuel.
 
 Both methods below make a spark or an ember, not a flame, so there's nothing to leak and nothing under pressure.
 
@@ -33,7 +33,7 @@ This is the kitchen "gas lighter": a long body with a button that makes a spark 
 2. **Remove the igniter.** Take off the button and cover and pull out the piezo unit, keeping its wire attached.
 3. **Mount it in the pipe.** Cut a hole near one end of the pipe just big enough for the igniter to sit snugly with the button sticking out.
 4. **Run two wires down the pipe.** A piezo igniter needs a return path. Connect one wire to its output lead and the other to its metal body or second terminal. Tape each connection.
-5. **Make the spark gap.** At the far end, fix the two metal tips so their points sit about 3–4 mm apart. Tape or glue them firmly so the gap can't shift. A piezo spark can cross a gap of a few millimetres, as explained in [how many volts is a gas lighter spark](/voltage-in-a-gas-lighter/).
+5. **Make the spark gap.** At the far end, fix the two metal tips so their points sit about 3–4 mm apart. Tape or glue them firmly so the gap can't shift. A piezo spark can cross a gap of a few millimeters, as explained in [how many volts is a gas lighter spark](/voltage-in-a-gas-lighter/).
 6. **Test it in a dim room.** Press the button: a blue-white spark should jump between the tips. If it doesn't, move the tips a little closer and try again. Then cap the open end.
 7. **Use it spark-first.** Hold the tip at the edge of the burner and start clicking before you turn the knob to low, so the spark is already there when the gas arrives. The full routine is in [how to light a gas stove manually](/manually-lighting-a-gas-stove/).
 

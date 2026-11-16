@@ -52,7 +52,7 @@ The parts of a piezo igniter:
 - **Hammer and springs** — store your thumb's force and release it all at once. That's the click you feel.
 - **Piezo crystal** — turns the hammer blow into a voltage pulse. It isn't a battery and never needs charging; it just wears out, but only after several tens of thousands of strikes.
 - **Electrode wire** — carries the pulse to the tip.
-- **Spark gap** — the few millimetres of air the spark jumps, right where the gas comes out.
+- **Spark gap** — the few millimeters of air the spark jumps, right where the gas comes out.
 
 The voltage is higher than most people expect, well over 10,000 volts, as we explain in [how many volts is a gas lighter spark](/voltage-in-a-gas-lighter/). It carries almost no energy, which is why it only stings if it [shocks you](/lighter-cause-a-shock/).
 
@@ -62,7 +62,7 @@ The long, fuel-free spark lighter many kitchens keep for the stove is the same p
 
 ## How a Zippo Works
 
-A Zippo uses no pressurized gas at all. The insert is packed with cotton soaked in liquid lighter fluid, and a wick runs from the cotton up into the chimney. The fluid climbs the wick by capillary action and evaporates at the top. When you roll the wheel against the flint, the sparks light that vapour. The holes in the chimney shelter the flame from wind, and closing the lid starves it of oxygen. We cover the safety side in [can a Zippo explode?](/can-a-zippo-explode/) and the upkeep in our [Zippo care guide](/zippo-repairs-how-to-take-care-of-your-zippo-lighter-and-find-replacement-parts/).
+A Zippo uses no pressurized gas at all. The insert is packed with cotton soaked in liquid lighter fluid, and a wick runs from the cotton up into the chimney. The fluid climbs the wick by capillary action and evaporates at the top. When you roll the wheel against the flint, the sparks light that vapor. The holes in the chimney shelter the flame from wind, and closing the lid starves it of oxygen. We cover the safety side in [can a Zippo explode?](/can-a-zippo-explode/) and the upkeep in our [Zippo care guide](/zippo-repairs-how-to-take-care-of-your-zippo-lighter-and-find-replacement-parts/).
 
 ## How an Arc Lighter Works
 

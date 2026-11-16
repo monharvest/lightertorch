@@ -44,7 +44,7 @@ The cost is bulk. An 18650 tube at ~4.6 inches rides fine in a jacket or bag, le
 
 ## 2. Wurkkos TS10 V2 — Best If You Want to Forget It's There
 
-**32 grams without a cell**, 71.5 mm long, 21 mm head. This is a light that disappears into a coin pocket, and it still does **1,400 lumens** from three CSP emitters — with **90 CRI**, which is the spec nobody advertises and everybody notices. High-CRI light renders colour honestly: skin, wiring insulation, wood grain, and blood all look like themselves rather than washed-out grey-blue. Once you've carried a 90 CRI light, a cheap cool-white one looks broken. It's **IP68**, runs Anduril 2, and adds RGB aux LEDs under the optics so you can find it in the dark.
+**32 grams without a cell**, 71.5 mm long, 21 mm head. This is a light that disappears into a coin pocket, and it still does **1,400 lumens** from three CSP emitters — with **90 CRI**, which is the spec nobody advertises and everybody notices. High-CRI light renders color honestly: skin, wiring insulation, wood grain, and blood all look like themselves rather than washed-out gray-blue. Once you've carried a 90 CRI light, a cheap cool-white one looks broken. It's **IP68**, runs Anduril 2, and adds RGB aux LEDs under the optics so you can find it in the dark.
 
 Two honest warnings. First, **it does not run on AA batteries** despite being AA-sized — it needs a 14500 lithium cell, and feeding it an alkaline AA will not work properly. Second, a 14500 in a light this small means turbo is brief; treat the high modes as bursts, not settings.
 
@@ -60,7 +60,7 @@ At 2.12 oz and 95.4 mm it's a comfortable pocket carry. Olight's proprietary cha
 
 ## 4. Streamlight MicroStream USB — Best Clip-On Utility Light
 
-A different shape of tool: a pen-thin 3.87-inch light with a **two-way pocket clip** that also grips a cap brim, turning it into an improvised headlamp. **250 lumens for 1.5 hours** on high, **50 lumens for 3.5 hours** on low, a 68 m beam, machined aluminium, and Streamlight's reputation for lights that survive being dropped on concrete by people who do that for a living.
+A different shape of tool: a pen-thin 3.87-inch light with a **two-way pocket clip** that also grips a cap brim, turning it into an improvised headlamp. **250 lumens for 1.5 hours** on high, **50 lumens for 3.5 hours** on low, a 68 m beam, machined aluminum, and Streamlight's reputation for lights that survive being dropped on concrete by people who do that for a living.
 
 Be clear about the compromises before buying: it charges over **micro-USB**, not USB-C, via a bezel you pull open — an annoyance in 2026 — and it's rated **IPX4**, meaning splash resistance only. Don't take it swimming. If Streamlight's build quality is the appeal, we compared the brand against its rivals in [Olight vs Fenix vs Streamlight](/olight-vs-fenix-vs-streamlight/). [Check the Streamlight MicroStream →](https://www.amazon.com/s?k=streamlight+microstream+usb&tag=lightertorch-20)
 
@@ -77,7 +77,7 @@ Be clear about the compromises before buying: it charges over **micro-USB**, not
 
 **Is 18650 or 14500 better for EDC?** 18650 for runtime and output, 14500 for carry comfort. If the light lives in a bag, take 18650. If it lives in your pocket, take 14500 — the light you actually carry beats the brighter one you leave at home.
 
-**What is high CRI and should I pay for it?** CRI measures how accurately a light renders colour, on a 100-point scale. 90+ looks natural; typical budget emitters sit around 70 and make everything look flat and blue. It costs a small amount of peak brightness. For anyone inspecting, repairing, or photographing anything, it's the best upgrade at this price.
+**What is high CRI and should I pay for it?** CRI measures how accurately a light renders color, on a 100-point scale. 90+ looks natural; typical budget emitters sit around 70 and make everything look flat and blue. It costs a small amount of peak brightness. For anyone inspecting, repairing, or photographing anything, it's the best upgrade at this price.
 
 **Do I need Anduril?** No. It's powerful and free, but a two-mode light with a good low mode covers 95% of use. Buy the interface you'll enjoy, not the one with the longest feature list.
 

@@ -44,7 +44,7 @@ An [electric arc lighter](https://www.amazon.com/s?k=electric+arc+lighter+rechar
 
 **2. Light your lighter or match first.** Get a steady flame going while all the gas knobs are still off.
 
-**3. Bring the flame to the burner edge.** Hold it just above the burner ports, at the rim — not directly over the centre. Come in from the side, not from above.
+**3. Bring the flame to the burner edge.** Hold it just above the burner ports, at the rim — not directly over the center. Come in from the side, not from above.
 
 **4. Now turn the knob.** Push in and turn to the **lowest** setting (often marked LITE or LOW). Most gas knobs need to be pressed in before they'll rotate. Low, not medium: less gas flowing means a smaller, more controlled ignition.
 

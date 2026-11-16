@@ -57,7 +57,7 @@ Butane is sealed under pressure and does not evaporate away. A butane insert tha
 
 Zippo rates the Single Torch at "up to 100 5-second ignitions per fill" from a 0.9 g capacity; their refillable butane category page claims up to 125 lights per fill. Either way, expect somewhere around a hundred uses between refills — noticeably less total burn time than a well-fed wick insert, but the fills are far less frequent because nothing leaks away between them.
 
-### Flame behaviour
+### Flame behavior
 
 A torch flame is hotter, narrower, and genuinely wind-resistant — it will relight a cigar in a breeze that defeats a soft flame. It is also the wrong tool for some jobs: too aggressive for lighting a pipe properly, and it will scorch what a soft flame would simply light.
 

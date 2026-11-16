@@ -8,7 +8,7 @@ categories: ['How-to Guides']
 tags: ['gas lighter', 'piezo igniter', 'voltage', 'spark', 'gas stove']
 ---
 
-**Quick answer:** Roughly **10,000 to 20,000 volts**. You can work it out from the spark itself. Dry air breaks down at about [3,000 volts per millimetre](https://hypertextbook.com/facts/2000/AliceHong.shtml), and a push-button gas lighter's spark jumps a gap of a few millimetres, so it needs at least 10,000 volts to get across. It still can't hurt you, because the pulse lasts microseconds and carries very little energy.
+**Quick answer:** Roughly **10,000 to 20,000 volts**. You can work it out from the spark itself. Dry air breaks down at about [3,000 volts per millimeter](https://hypertextbook.com/facts/2000/AliceHong.shtml), and a push-button gas lighter's spark jumps a gap of a few millimeters, so it needs at least 10,000 volts to get across. It still can't hurt you, because the pulse lasts microseconds and carries very little energy.
 
 That covers the push-button lighters that use a piezo igniter: most kitchen spark lighters, torch lighters and grill buttons. A flint-wheel lighter like a BIC makes sparks by friction instead, so it has no voltage at all. How the main lighter types compare is in [Zippo vs BIC vs arc lighter](/zippo-vs-bic-vs-arc-lighter/).
 
@@ -20,7 +20,7 @@ How hard it's struck matters. In one hands-on test, a crystal taken out of a gri
 
 ## The Math: Why It Must Be Over 10,000 Volts
 
-A spark can't jump a gap until the voltage is high enough to break down the air in it. For dry air that's roughly 3,000 volts per millimetre (the exact figure shifts with the electrode shape and the air pressure).
+A spark can't jump a gap until the voltage is high enough to break down the air in it. For dry air that's roughly 3,000 volts per millimeter (the exact figure shifts with the electrode shape and the air pressure).
 
 | Spark gap | Voltage needed to jump it |
 |---|---|
@@ -29,7 +29,7 @@ A spark can't jump a gap until the voltage is high enough to break down the air 
 | 4 mm | about 12,000 V |
 | 7 mm | about 21,000 V |
 
-A gas lighter's gap is a few millimetres, so its spark is at least 10,000 volts, and the 7 mm spark from that grill-lighter crystal works out at around 20,000. That's where the 10,000–20,000 V range comes from.
+A gas lighter's gap is a few millimeters, so its spark is at least 10,000 volts, and the 7 mm spark from that grill-lighter crystal works out at around 20,000. That's where the 10,000–20,000 V range comes from.
 
 ## Why 10,000 Volts Doesn't Hurt You
 
@@ -63,7 +63,7 @@ For the full anatomy of each type, see [how does a lighter work?](/inside-of-a-g
 
 **Does a gas lighter need a battery?** A piezo one doesn't. The crystal makes the voltage from the hammer blow, so it never needs charging. Arc lighters, including most [electric candle lighters](/best-candle-lighters/), are the ones with batteries.
 
-**How many volts is a grill igniter?** Grill push-button igniters use the same piezo mechanism, so they're in the same range: roughly 10,000–20,000 volts, enough to jump a gap of several millimetres.
+**How many volts is a grill igniter?** Grill push-button igniters use the same piezo mechanism, so they're in the same range: roughly 10,000–20,000 volts, enough to jump a gap of several millimeters.
 
 **Why does the spark sometimes miss the gas?** Either the gap is too wide or dirty for the pulse to jump reliably, or the gas-air mix at the spark point is too rich or too lean. On a stove, a misaligned burner cap is the usual cause. If a handheld lighter sparks but won't catch, see [how to fix a lighter that won't light](/fixing-a-lighter/).
 

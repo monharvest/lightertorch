@@ -23,7 +23,7 @@ Headlamps get bought on lumens and regretted on everything else. A camping headl
 | **Battery strategy** | Swappable spares | Rechargeable, sometimes rear-mounted |
 | **Deal-breaker** | Dead by night two | Bounce |
 
-The one spec both share is **beam quality over raw output**. A 400-lumen light with a clean, wide hotspot beats an 800-lumen light that throws a bright ring with a dark centre — in a tent and on a trail alike.
+The one spec both share is **beam quality over raw output**. A 400-lumen light with a clean, wide hotspot beats an 800-lumen light that throws a bright ring with a dark center — in a tent and on a trail alike.
 
 ## The Comparison
 
@@ -65,7 +65,7 @@ It's fully rechargeable with no AAA fallback, which is the trade-off against the
 
 **45 grams**, 400 lumens, USB-C. The NU25 UL is the light that makes you question why the others weigh twice as much.
 
-The UL revision swapped the old braided strap and heavier housing for a minimal build, and the result is a headlamp you stop noticing. It runs three outputs — a white flood, a high-CRI beam that makes colours look right (genuinely useful for cooking, first aid, or reading a map), and red for night vision.
+The UL revision swapped the old braided strap and heavier housing for a minimal build, and the result is a headlamp you stop noticing. It runs three outputs — a white flood, a high-CRI beam that makes colors look right (genuinely useful for cooking, first aid, or reading a map), and red for night vision.
 
 At this weight and price it's the obvious backpacking choice, and it's also the sensible "keep one in the car / one in the emergency kit" light. It pairs well with the rest of a [blackout kit](/best-flashlights-for-power-outages/).
 
@@ -77,7 +77,7 @@ At this weight and price it's the obvious backpacking choice, and it's also the 
 
 BioLite solved the problem every runner has with headlamps: bounce. The light housing sits **flush against a moisture-wicking fabric band** rather than perched on a plastic bracket, and the battery moves to the **back of your head**, which balances the whole thing front-to-rear.
 
-The practical result is that it stays put. Most headlamps at this weight develop a slow nod at running cadence that becomes maddening over an hour. This one doesn't. It also has a **rear red strobe**, which matters more than most runners realise — if any part of your route is on a road, being seen from behind is the actual safety feature.
+The practical result is that it stays put. Most headlamps at this weight develop a slow nod at running cadence that becomes maddening over an hour. This one doesn't. It also has a **rear red strobe**, which matters more than most runners realize — if any part of your route is on a road, being seen from behind is the actual safety feature.
 
 425 lumens with a "run-forever" mode that lets it run indefinitely off a power bank in your pack.
 

@@ -68,19 +68,19 @@ An [arc lighter](https://www.amazon.com/s?k=electric+arc+lighter+rechargeable&ta
 - **Holding the flame lit.** This is the big one. Every extra second burns fuel you can't get back, and on a disposable the metal hood gets genuinely hot, so keep each light short rather than holding it burning. Long burns are both the fastest way to drain a lighter and the most common way people burn their thumb.
 - **Running the flame high.** If your lighter has an adjuster, a lower flame does the same job on most tasks and stretches the fuel noticeably.
 - **Heat.** A lighter left on a dashboard loses fuel far faster than one in a drawer, and a pressurised tank in direct sun is a genuine hazard — see [can a Zippo explode?](/can-a-zippo-explode/) for what actually goes wrong.
-- **Cold, temporarily.** A lighter only works while its fuel is warm enough to boil. BIC fills its lighters with [pure isobutane](https://nam.bic.com/en-us/lighter-frequently-asked-questions), which boils at about **−12 °C (11 °F)** ([PubChem](https://pubchem.ncbi.nlm.nih.gov/compound/Isobutane)), so a BIC keeps lighting well below freezing and only fades as it nears that point. Lighters running on ordinary n-butane give up much sooner: it boils at **−0.5 °C (31 °F)** ([PubChem](https://pubchem.ncbi.nlm.nih.gov/compound/Butane)), and below roughly 40 °F it stops making enough vapour to light. Either way nothing is broken and no fuel is lost — warm it in a fist for a minute and it works again. More on that in [how to fix a lighter that won't light](/fixing-a-lighter/).
+- **Cold, temporarily.** A lighter only works while its fuel is warm enough to boil. BIC fills its lighters with [pure isobutane](https://nam.bic.com/en-us/lighter-frequently-asked-questions), which boils at about **−12 °C (11 °F)** ([PubChem](https://pubchem.ncbi.nlm.nih.gov/compound/Isobutane)), so a BIC keeps lighting well below freezing and only fades as it nears that point. Lighters running on ordinary n-butane give up much sooner: it boils at **−0.5 °C (31 °F)** ([PubChem](https://pubchem.ncbi.nlm.nih.gov/compound/Butane)), and below roughly 40 °F it stops making enough vapor to light. Either way nothing is broken and no fuel is lost — warm it in a fist for a minute and it works again. More on that in [how to fix a lighter that won't light](/fixing-a-lighter/).
 
 ## Four Pieces of Advice You'll See That Are Wrong
 
 This article previously repeated some of these, so it's worth being blunt about them:
 
-**"You can refill a BIC and replace its flint."** You can't, in any practical sense. Disposables have no fill valve, and the flint sits under a crimped metal hood. People do pry them open, but you're working millimetres from a pressurised butane tank to save a dollar. Refillables are for refilling — see [filling up a gas lighter](/filling-up-a-gas-lighter/).
+**"You can refill a BIC and replace its flint."** You can't, in any practical sense. Disposables have no fill valve, and the flint sits under a crimped metal hood. People do pry them open, but you're working millimeters from a pressurised butane tank to save a dollar. Refillables are for refilling — see [filling up a gas lighter](/filling-up-a-gas-lighter/).
 
-**"A Zippo runs on gasoline, kerosene or diesel."** Don't. Zippo specifies naphtha-based lighter fluid. Kerosene and diesel won't wick properly and will foul the wick and reek; gasoline has a far lower flash point and a vapour that behaves very differently in an open-wick lighter. Use the correct fluid — it costs a few dollars.
+**"A Zippo runs on gasoline, kerosene or diesel."** Don't. Zippo specifies naphtha-based lighter fluid. Kerosene and diesel won't wick properly and will foul the wick and reek; gasoline has a far lower flash point and a vapor that behaves very differently in an open-wick lighter. Use the correct fluid — it costs a few dollars.
 
 **"Store lighters in the freezer to stop the fuel evaporating."** No. Freezing a butane lighter doesn't preserve fuel meaningfully, and it guarantees the lighter won't work until it warms back up, plus you get condensation inside the mechanism when you take it out. Cool and dry, not frozen.
 
-**"Warm the lighter to make it last longer."** Warming a cold butane lighter restores its vapour pressure so it will *light* — that part is true and useful. But warmth doesn't extend its overall life; sustained heat does the opposite by accelerating fuel loss.
+**"Warm the lighter to make it last longer."** Warming a cold butane lighter restores its vapor pressure so it will *light* — that part is true and useful. But warmth doesn't extend its overall life; sustained heat does the opposite by accelerating fuel loss.
 
 ## Getting the Most Out of One
 

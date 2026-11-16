@@ -42,7 +42,7 @@ The familiar plastic wand lighter. Cheap, available everywhere, and completely a
 
 **Refillable or rechargeable.** Both beat disposable on cost and waste. Which one you prefer mostly comes down to whether you'd rather keep a butane can or a USB cable to hand.
 
-**Windproof behaviour.** Arc lighters are genuinely unaffected by wind because there's no flame. A butane flame can be blown out, which matters on a patio or near an open window.
+**Windproof behavior.** Arc lighters are genuinely unaffected by wind because there's no flame. A butane flame can be blown out, which matters on a patio or near an open window.
 
 **A stable base or hanging loop.** Minor, but a lighter that stands up or hangs by the fireplace is a lighter you can find.
 

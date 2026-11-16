@@ -1091,3 +1091,17 @@ ranks 6.1 with 989 impressions but only 3 clicks, so this pass is title/meta plu
 - Fixed 3x "vapour" -> "vapor" on /filling-up-a-gas-lighter/ (US English rule).
 - Open: check the 5-entry menu column on desktop and phone; request indexing for the new URL once
   live; `/filling-up-a-gas-lighter/` still uses UK "vapour" in 3 places (US English rule).
+
+## 2026-11-16 — Monday session log
+
+- Branch `session-2026-11-16` (from master = origin/master at 35bb7ef). Not pushed.
+- US English sweep across all posts (14 files, 46 lines): vapour -> vapor (incl. the 3 left on
+  /fixing-a-lighter/ and 3 on /a-gas-lighter-last-how-long/), colour -> color (incl. "Color Rendering
+  Index"), metre/millimetre -> meter/millimeter, centre -> center, aluminium -> aluminum,
+  behaviour -> behavior, grey -> gray, realise -> realize. No URLs touched. Repo now has 0 hits.
+- Build passes, 51 pages.
+- Holiday stock check: only a server-side fetch from a German IP was possible, so most picks show
+  "cannot be shipped to your location" — inconclusive. Armor brass `B0007RX59O` showed "Only 2 left".
+  Flint/wick co-pack `B01G2IUJX6`, Zippo butane insert `B0D33ZGNFD` and Acebeam TAC 2AA `B0DCMHQBKQ`
+  showed "no featured offers" — recheck these three with a US delivery ZIP in the box browser on Thursday.
+- Dashboard (localhost:3000) down; Ubersuggest not opened this session (no new draft).

@@ -40,11 +40,11 @@ Specific models, and why camping and running want different ones, are in [best h
 
 A lantern isn't a luxury item — it solves the problem headlamps create. Sit four people round a table wearing headlamps and everyone spends the evening being dazzled. A [lantern](https://www.amazon.com/s?k=led+camping+lantern+rechargeable&tag=lightertorch-20) throws diffuse light in all directions, so faces are lit and nobody is aiming anything at anybody. Our picks are in [best rechargeable camping lanterns](/best-rechargeable-camping-lanterns/).
 
-Look for a hanging hook or a magnetic base, a warm colour temperature (3,000–4,000 K is far more pleasant than cold blue-white at close range), and a mid-mode runtime in the tens of hours. Many double as power banks, which is genuinely useful on a longer trip.
+Look for a hanging hook or a magnetic base, a warm color temperature (3,000–4,000 K is far more pleasant than cold blue-white at close range), and a mid-mode runtime in the tens of hours. Many double as power banks, which is genuinely useful on a longer trip.
 
 ### Handheld torch: only if you need reach
 
-A handheld earns its place when you need to see something 50 metres away — checking a noise at the treeline, following a trail marker, finding the car park, signalling. For that, output and beam focus both matter, and this is where the 1,000-lumen numbers are actually meaningful.
+A handheld earns its place when you need to see something 50 meters away — checking a noise at the treeline, following a trail marker, finding the car park, signalling. For that, output and beam focus both matter, and this is where the 1,000-lumen numbers are actually meaningful.
 
 If you're carrying one anyway for everyday use, a compact pocket light does the job fine; see [best EDC flashlights under $50](/best-edc-flashlights-under-50/). If distance is the whole point, [long-range flashlights](/what-is-the-best-long-range-flashlight/) are a different category with different specs.
 

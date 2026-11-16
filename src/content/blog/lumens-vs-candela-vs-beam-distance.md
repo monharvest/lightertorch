@@ -8,7 +8,7 @@ categories: ['Buying Guides']
 tags: ['lumens', 'candela', 'lux', 'beam distance', 'ANSI FL1', 'throw', 'flood']
 ---
 
-**Quick answer:** **Lumens** are how much light the flashlight makes in total. **Candela** is how much of it is concentrated into the beam. **Lux** is how much actually lands on the thing you're looking at. A light can have enormous lumens and terrible reach, or modest lumens and huge reach — it depends entirely on the reflector. The one formula worth memorising: **beam distance in metres = 2 × √candela**. A light rated 10,000 cd throws 200 m. That's it.
+**Quick answer:** **Lumens** are how much light the flashlight makes in total. **Candela** is how much of it is concentrated into the beam. **Lux** is how much actually lands on the thing you're looking at. A light can have enormous lumens and terrible reach, or modest lumens and huge reach — it depends entirely on the reflector. The one formula worth memorising: **beam distance in meters = 2 × √candela**. A light rated 10,000 cd throws 200 m. That's it.
 
 If you've ever bought a 2,000-lumen flashlight and been disappointed that it couldn't light up a tree 150 m away, this article is why.
 
@@ -18,9 +18,9 @@ Picture a bucket of water.
 
 - **Lumens (lm)** = how much water is in the bucket. Total light output, all directions summed.
 - **Candela (cd)** = how tightly you're aiming it. Water through a hose nozzle versus water tipped out. Same volume, completely different reach.
-- **Lux (lx)** = how wet the target gets. Light per square metre arriving at a surface.
+- **Lux (lx)** = how wet the target gets. Light per square meter arriving at a surface.
 
-Formally: a lumen is total luminous flux. A candela is luminous intensity (it's one of the seven [SI base units, maintained in the US by NIST](https://www.nist.gov/si-redefinition/candela)) — lumens per unit of solid angle, in one direction. A lux is one lumen spread over one square metre.
+Formally: a lumen is total luminous flux. A candela is luminous intensity (it's one of the seven [SI base units, maintained in the US by NIST](https://www.nist.gov/si-redefinition/candela)) — lumens per unit of solid angle, in one direction. A lux is one lumen spread over one square meter.
 
 The relationship people never get taught:
 
@@ -57,13 +57,13 @@ So 2,500 cd = 100 m. 10,000 cd = 200 m. 40,000 cd = 400 m. 250,000 cd = 1,000 m.
 
 Note the shape of that: **to double your beam distance you need four times the candela.** This is the single most important thing to understand about flashlight shopping. The jump from a 200 m light to a 400 m light is not a small upgrade — it's a fundamentally bigger, more expensive light.
 
-**Here's the catch nobody mentions:** 0.25 lux is *almost nothing*. You can barely make out shapes. The distance at which you can actually identify what you're looking at is roughly **half** the ANSI figure, sometimes less. A "300 metre" flashlight is a useful 150 metre flashlight. Halve every beam distance number you read and you'll never be disappointed.
+**Here's the catch nobody mentions:** 0.25 lux is *almost nothing*. You can barely make out shapes. The distance at which you can actually identify what you're looking at is roughly **half** the ANSI figure, sometimes less. A "300 meter" flashlight is a useful 150 meter flashlight. Halve every beam distance number you read and you'll never be disappointed.
 
 **Output (lm).** Measured in an integrating sphere at **30 seconds** after switch-on. This matters because most modern lights step down from turbo within a minute or two to manage heat. The 30-second figure is real but temporary; the sustained output is often 30–50% of it.
 
 **Runtime (h).** Measured until output falls to **10% of initial**. So a light "rated 4 hours" spends much of hour four being dim. Compare runtimes on the mode you'll actually use, not turbo.
 
-**Impact resistance and water rating.** Drop height in metres, and an IPX code. IPX4 is splash, IPX7 is 1 m for 30 minutes, IPX8 is deeper.
+**Impact resistance and water rating.** Drop height in meters, and an IPX code. IPX4 is splash, IPX7 is 1 m for 30 minutes, IPX8 is deeper.
 
 ## Working the Numbers Yourself
 
@@ -92,15 +92,15 @@ That last calculation is the one worth doing before buying. Decide the distance 
 | Search & rescue, marine | **Candela** | 50,000+ cd |
 | Astronomy, spotting | **Candela** | 100,000+ cd |
 
-For everyday use, lumens is the right number — you want a broad wash of light nearby, and beam distance is irrelevant when the wall is three metres away. See [how many lumens should a flashlight have?](/how-many-lumens-should-flashlight-have-2/) for use-by-use figures.
+For everyday use, lumens is the right number — you want a broad wash of light nearby, and beam distance is irrelevant when the wall is three meters away. See [how many lumens should a flashlight have?](/how-many-lumens-should-flashlight-have-2/) for use-by-use figures.
 
 For anything at distance, ignore lumens and read candela. A [long-throw flashlight](https://www.amazon.com/s?k=long+throw+flashlight+high+candela&tag=lightertorch-20) with 150,000 cd and 800 lumens will outperform a 5,000-lumen floodlight at 300 m by a wide margin. Our [long-range flashlight guide](/what-is-the-best-long-range-flashlight/) is built entirely around this number.
 
 ## Two More Specs Worth Knowing
 
-**CRI (Colour Rendering Index).** How accurately the light shows colour, on a 0–100 scale. Cheap cool-white LEDs sit around 70 CRI and make everything look washed-out and blue-green. A **90+ CRI** light shows blood, wiring, wood grain and skin properly. It costs you maybe 10–15% of your lumens, and for close-up work it's the best trade in flashlights. Several picks in [best EDC flashlights under $50](/best-edc-flashlights-under-50/) offer high-CRI emitters.
+**CRI (Color Rendering Index).** How accurately the light shows color, on a 0–100 scale. Cheap cool-white LEDs sit around 70 CRI and make everything look washed-out and blue-green. A **90+ CRI** light shows blood, wiring, wood grain and skin properly. It costs you maybe 10–15% of your lumens, and for close-up work it's the best trade in flashlights. Several picks in [best EDC flashlights under $50](/best-edc-flashlights-under-50/) offer high-CRI emitters.
 
-**Colour temperature (K).** 6,500 K is cold blue-white, 5,000 K neutral, 4,000 K warm, 3,000 K distinctly yellow. Warmer tints cut through fog, rain and dust noticeably better, and cause less eye strain at night. Cool white measures higher in lumens, which is why budget lights default to it.
+**Color temperature (K).** 6,500 K is cold blue-white, 5,000 K neutral, 4,000 K warm, 3,000 K distinctly yellow. Warmer tints cut through fog, rain and dust noticeably better, and cause less eye strain at night. Cool white measures higher in lumens, which is why budget lights default to it.
 
 ## Common Claims and How to Read Them
 
@@ -118,11 +118,11 @@ For anything at distance, ignore lumens and read candela. A [long-throw flashlig
 
 **What's the difference between lumens and candela?** Lumens measure total light output in every direction. Candela measures intensity in one direction — how concentrated the beam is. Two lights with identical lumens can differ tenfold in candela depending on their reflectors.
 
-**How do I convert candela to beam distance?** Beam distance in metres = 2 × the square root of candela. 10,000 cd gives 200 m. To reverse it: candela = (distance ÷ 2)².
+**How do I convert candela to beam distance?** Beam distance in meters = 2 × the square root of candela. 10,000 cd gives 200 m. To reverse it: candela = (distance ÷ 2)².
 
 **Is higher lumens always better?** No. Beyond what you need, extra lumens cost runtime and heat while adding nothing. For distance you want candela; for close work you want beam width and CRI.
 
-**What is lux?** Illuminance — lumens landing per square metre. It's what a light meter reads, and it's the number that describes how bright a surface actually looks. lux = candela ÷ distance².
+**What is lux?** Illuminance — lumens landing per square meter. It's what a light meter reads, and it's the number that describes how bright a surface actually looks. lux = candela ÷ distance².
 
 **Why does my 1,000-lumen flashlight look dimmer than the box suggests?** Three usual reasons: ANSI output is measured at 30 seconds and the light has since stepped down for heat; the beam is wide so the light is spread thin; or the figure was emitter lumens rather than out-the-front.
 

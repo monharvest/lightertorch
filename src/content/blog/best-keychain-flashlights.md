@@ -61,7 +61,7 @@ USB-C charging, which is the correct port in 2026 — see our [USB-C flashlight 
 
 Eighteen grams, **300 lumens**, and a properly designed multi-mode interface rather than the two-step most keychain lights offer. The clip-on keyring attachment means you can take the light off without wrestling your whole keyring, which is a small thing you'll appreciate weekly.
 
-Nitecore sells variants worth knowing about: the **high-CRI** version renders colour accurately (useful for anything you're actually inspecting), and the **UV** version is a legitimately handy tool for spotting leaks, checking currency, and finding pet stains.
+Nitecore sells variants worth knowing about: the **high-CRI** version renders color accurately (useful for anything you're actually inspecting), and the **UV** version is a legitimately handy tool for spotting leaks, checking currency, and finding pet stains.
 
 **The catch:** button activation, and the built-in cell is small. Pick the variant deliberately — the standard, high-CRI and UV models look identical in listings.
 
@@ -69,7 +69,7 @@ Nitecore sells variants worth knowing about: the **high-CRI** version renders co
 
 ## 4. Streamlight Nano — Best "Never Think About It" Light
 
-About 10 lumens, roughly 9 grams, machined aluminium, and it runs on four button cells. There is no charging port, no lithium cell to age out, and nothing to configure.
+About 10 lumens, roughly 9 grams, machined aluminum, and it runs on four button cells. There is no charging port, no lithium cell to age out, and nothing to configure.
 
 That's the whole pitch, and it's a better pitch than the spec sheet suggests. A Nano bought today and forgotten will still light up in five years. Ten lumens is enough for a keyhole, a dropped item under a car seat, or a dark stairwell — which is 90% of what a keychain light gets used for.
 
@@ -92,7 +92,7 @@ Output runs from a firefly mode up to 120 lumens, with a twist interface. It's b
 - **Want it to always work with zero effort?** Twist-activated, built-in cell: **Olight i1R 2 Pro**.
 - **Want it to replace a real flashlight?** **RovyVon Aurora A5x**.
 - **Want it to still work in five years, unattended?** **Streamlight Nano**.
-- **Want UV or accurate colour?** **Nitecore TIKI**, correct variant.
+- **Want UV or accurate color?** **Nitecore TIKI**, correct variant.
 - **Want to swap a battery instead of charging?** **ThruNite Ti3 V2**.
 
 A note on the money: everything here is under about $40, and the difference between a $12 and a $35 keychain light is real but bounded — better regulation, better waterproofing, a cell that lasts more than a year. The bigger jumps in quality happen further up the price ladder, which we break down in [$20 vs $100 flashlight](/20-vs-100-dollar-flashlight/).
@@ -117,6 +117,6 @@ Keychain flashlights are fine in carry-on luggage, incidentally — it's lighter
 
 **Are rechargeable or battery keychain lights better?** Rechargeable for daily convenience, replaceable cells for reliability over years. If it lives in an emergency kit and gets checked rarely, choose replaceable.
 
-**Will a keychain flashlight survive on my keys?** The aluminium ones will, cosmetically battered. The failure points are charging ports filling with lint and cells degrading, not the body.
+**Will a keychain flashlight survive on my keys?** The aluminum ones will, cosmetically battered. The failure points are charging ports filling with lint and cells degrading, not the body.
 
 **Can I take a keychain flashlight on a plane?** Yes — [TSA allows flashlights](https://www.tsa.gov/travel/security-screening/whatcanibring/items/flashlights) in carry-on and checked bags. Spare lithium cells have to travel in your carry-on, not checked luggage ([FAA](https://www.faa.gov/hazmat/packsafe/lithium-batteries)).
