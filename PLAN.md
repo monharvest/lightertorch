@@ -1105,3 +1105,11 @@ ranks 6.1 with 989 impressions but only 3 clicks, so this pass is title/meta plu
   Flint/wick co-pack `B01G2IUJX6`, Zippo butane insert `B0D33ZGNFD` and Acebeam TAC 2AA `B0DCMHQBKQ`
   showed "no featured offers" — recheck these three with a US delivery ZIP in the box browser on Thursday.
 - Dashboard (localhost:3000) down; Ubersuggest not opened this session (no new draft).
+
+## 2026-11-23 — Monday session log
+
+- Pushed `session-2026-11-16` (6670f0a, US spelling sweep across 14 posts) to master, approved by Batu on Nov 17 (the Mac was offline then). Build OK, 51 pages. Live check: all 14 posts return 200 with no British spellings left; gift guide and roundup return 200 with only `tag=lightertorch-20` links.
+- Amazon US stock recheck (ZIP 10001): B01G2IUJX6 Zippo flint/wick co-pack in stock (ships from Amazon, sold by JCW Trading, third party); B0D33ZGNFD Zippo single torch insert in stock (Amazon); B0DCMHQBKQ Acebeam TAC 2AA in stock (ships from Amazon, sold by ACEBEAM).
+- Ubersuggest (Nov 21 rank update): On-Page SEO 99, 3 issues; organic keywords 264 (-21.9%), organic traffic 122 (+125.9%), backlinks 131, DA 6. Tracked: "brightest budget flashlight" #41 (new), "what is inside lighters" #87 (was 71); the other 4 are pending or not ranked.
+- Local dashboard (localhost:3000) was down again.
+- Next: Ubersuggest Keyword Ideas for the next post (camping lantern candidate from Nov 3), PD36 TAC / PD36R ACE decision, last holiday pass before Black Friday/Cyber Monday.
