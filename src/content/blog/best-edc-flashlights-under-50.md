@@ -2,12 +2,13 @@
 title: "Best EDC Flashlights Under $50 (2026): 4 Worth Carrying"
 description: 'The sub-$50 band is where EDC flashlights get genuinely good. Four picks compared on real specs — output, runtime, size, charging — plus what to skip.'
 pubDate: '2026-08-07'
+updatedDate: '2026-11-26'
 heroImage: '/uploads/2026/08/edc-flashlights-pocket-carry-flatlay.webp'
 categories: ['Buying Guides']
 tags: ['EDC flashlight', 'everyday carry', 'budget flashlight', 'pocket flashlight', '14500', '18650']
 ---
 
-**Quick answer:** Under $50 you can have a genuinely excellent pocket light — you just have to pick which compromise you want. Want the most light and runtime? The [Sofirn SC31 Pro](https://www.amazon.com/s?k=sofirn+sc31+pro&tag=lightertorch-20) (2,000 lumens, 18650, USB-C). Want something you'll actually forget is in your pocket? The [Wurkkos TS10 V2](https://www.amazon.com/s?k=wurkkos+ts10+v2&tag=lightertorch-20) (32 g, 90 CRI). Want zero menus and zero fuss? The [Olight i5R EOS](https://www.amazon.com/OLIGHT-Rechargeable-Tail-Switch-Flashlight-Emergency/dp/B09FZ19628/?tag=lightertorch-20) (350 lumens, two modes, one button).
+**Quick answer:** Under $50 you can have a genuinely excellent pocket light — you just have to pick which compromise you want. Want the most light and runtime? The [Sofirn SC31 Pro](https://www.amazon.com/s?k=sofirn+sc31+pro&tag=lightertorch-20) (2,000 lumens, 18650, USB-C). Want something you'll actually forget is in your pocket? The [Wurkkos TS10 V2](https://www.amazon.com/s?k=wurkkos+ts10+v2&tag=lightertorch-20) (32 g, 90 CRI). Want zero menus and zero fuss? The [Olight i5R EOS](https://www.amazon.com/dp/B09FZ19628/?tag=lightertorch-20) (350 lumens, two modes, one button).
 
 The sub-$50 band changed more than any other over the last few years. Onboard USB-C charging, 90+ CRI emitters, and IP68 sealing all used to be $80+ features; today they're routine at half that. What you're still paying up for above $50 is beam quality at distance, warranty support, and machining polish — not raw capability. We break that trade-off down in detail in [$20 vs $100 flashlight](/20-vs-100-dollar-flashlight/).
 
@@ -25,10 +26,10 @@ The sub-$50 band changed more than any other over the last few years. Onboard US
 |---|---|---|---|---|
 | **Max output** | 2,000 lm | 1,400 lm | 350 lm | 250 lm |
 | **Emitter** | SST40, 6500K | 3× CSP, 90 CRI (4000K or ~5800K) | — | — |
-| **Battery** | 18650 | 14500 (**not** AA) | 14500, built in | Li-ion, built in |
-| **Charging** | USB-C onboard | USB-C onboard | USB-C onboard | micro-USB (pull bezel) |
-| **Water rating** | IPX8 | IP68 | IPX8 | IPX4 |
-| **Size / weight** | ~4.6 in, ~2 oz (no cell) | 71.5 mm, 32 g (no cell) | 95.4 mm, 2.12 oz | 3.87 in |
+| **Battery** | 18650 | 14500 (**not** AA) | Custom 14500 (also runs on AA) | Li-ion, built in |
+| **Charging** | USB-C onboard | None (external charger) | USB-C port on the battery | micro-USB (slide sleeve) |
+| **Water rating** | IPX8 | IPX8 | IPX8 | IPX4 |
+| **Size / weight** | ~4.6 in, ~2 oz (no cell) | 71.5 mm, 32 g (no cell) | 95.4 mm, 2.12 oz | 3.87 in, 1.2 oz |
 | **Interface** | Anduril 2 | Anduril 2 | 2 modes, tail switch | 2 modes, tail switch |
 | **Best for** | Most output + runtime | Pocketability + color accuracy | Simplicity | Clipping to a cap or pocket |
 
@@ -36,7 +37,7 @@ The sub-$50 band changed more than any other over the last few years. Onboard US
 
 ## 1. Sofirn SC31 Pro — Best Overall Under $50
 
-This is the light the enthusiast forums have defaulted to for years, and the reason is unglamorous: it does everything competently and costs almost nothing. The SST40 emitter pushes **2,000 lumens** with about **226 m of throw**, the 18650 cell charges over **USB-C right in the light**, it's rated **IPX8**, and it runs full Anduril 2.
+This is the light the enthusiast forums have defaulted to for years, and the reason is unglamorous: it does everything competently and costs almost nothing. [Sofirn rates the SST40 emitter at **2,000 lumens** with up to **226 m of throw**](https://us.sofirnlight.com/products/sofirn-sc31pro-edc-flashlight-with-anduril-2-0-ui), the 18650 cell charges over **USB-C right in the light**, it's rated **IPX8** (to 2 m), and it runs full Anduril 2.
 
 The runtime numbers are what actually matter for carry. Turbo is a party trick that thermally steps down within minutes; the useful figures are **900 lumens for roughly 2 hours 10 minutes** on High and **300 lumens for about 5 hours 50 minutes** on Medium. That medium mode is more light than most people ever need and it lasts an evening — the same logic we apply in the [power outage kit guide](/best-flashlights-for-power-outages/).
 
@@ -44,25 +45,25 @@ The cost is bulk. An 18650 tube at ~4.6 inches rides fine in a jacket or bag, le
 
 ## 2. Wurkkos TS10 V2 — Best If You Want to Forget It's There
 
-**32 grams without a cell**, 71.5 mm long, 21 mm head. This is a light that disappears into a coin pocket, and it still does **1,400 lumens** from three CSP emitters — with **90 CRI**, which is the spec nobody advertises and everybody notices. High-CRI light renders color honestly: skin, wiring insulation, wood grain, and blood all look like themselves rather than washed-out gray-blue. Once you've carried a 90 CRI light, a cheap cool-white one looks broken. It's **IP68**, runs Anduril 2, and adds RGB aux LEDs under the optics so you can find it in the dark.
+[**32 grams without a cell**, 71.5 mm long, 21 mm head](https://wurkkos.com/products/ts10v2), per Wurkkos. This is a light that disappears into a coin pocket, and it still does [**1,400 lumens** and a 130 m beam](https://wurkkos.com/u_file/2401/25/file/TS10.pdf) from three CSP emitters — with **90 CRI**, which is the spec nobody advertises and everybody notices. High-CRI light renders color honestly: skin, wiring insulation, wood grain, and blood all look like themselves rather than washed-out gray-blue. Once you've carried a 90 CRI light, a cheap cool-white one looks broken. It's rated **IPX8** (2 m underwater), runs Anduril 2, and adds RGB aux LEDs under the optics so you can find it in the dark.
 
-Two honest warnings. First, **it does not run on AA batteries** despite being AA-sized — it needs a 14500 lithium cell, and feeding it an alkaline AA will not work properly. Second, a 14500 in a light this small means turbo is brief; treat the high modes as bursts, not settings.
+Three honest warnings. First, **it does not run on AA batteries** despite being AA-sized — [Wurkkos's manual](https://wurkkos.com/u_file/2401/25/file/TS10.pdf) lists alkaline and NiMH AA cells as incompatible; it needs a 14500 lithium cell. Second, **there is no charging port**: Wurkkos lists none on the light or the included 14500, so you'll need an external cell charger — the drawback we warn about above. Third, a 14500 in a light this small means turbo is brief; treat the high modes as bursts, not settings.
 
 Pick the 4000K version if you're choosing. Neutral white is easier on the eyes and better outdoors. [Check the Wurkkos TS10 V2 →](https://www.amazon.com/s?k=wurkkos+ts10+v2&tag=lightertorch-20)
 
 ## 3. Olight i5R EOS — Best for People Who Hate Flashlight Menus
 
-Some people want a flashlight, not a hobby. The i5R EOS is a **350-lumen**, two-mode, tail-switch light in an AA-sized body with the 14500 cell and **USB-C charging built in**. Click for high, half-press or click again for low. That's the entire manual.
+Some people want a flashlight, not a hobby. The i5R EOS is a **350-lumen**, two-mode, tail-switch light in an AA-sized body. It runs on a custom 14500 cell with a **USB-C port built into the battery**, and [Olight says it also accepts alkaline, NiMH, and lithium iron AA batteries](https://www.olight.com/blog/post/olight-i5r-vs-i5t-which-is-the-best-edc-flashlight) in a pinch. Half-press the tail switch for momentary light, half-press again to swap between high and low, click fully to stay on. That's the entire manual.
 
-Its numbers look modest next to the others and that's mostly framing: 350 lumens with a **64 m throw** covers a driveway, a crawlspace, a dog walk, and a dropped key — the real jobs. What sells it is the low mode: **15 lumens for 37 hours**, which means it is genuinely still working two nights into an outage while the turbo-chasing lights are dead. High runs 350 lumens for about 10 minutes then holds 150 lumens for roughly another 170 minutes.
+Its numbers look modest next to the others and that's mostly framing: 350 lumens with a **64 m throw** covers a driveway, a crawlspace, a dog walk, and a dropped key — the real jobs. What sells it is the low mode: **15 lumens for 37 hours**, which means it is genuinely still working two nights into an outage while the turbo-chasing lights are dead. [Olight rates High at 350 lumens for about 10 minutes, then 150 lumens for roughly another 170 minutes](https://www.olight.com/blog/post/olight-i5r-vs-i5t-which-is-the-best-edc-flashlight), with IPX8 sealing and a 1.5 m drop test.
 
-At 2.12 oz and 95.4 mm it's a comfortable pocket carry. Olight's proprietary charging on other models annoys people; this one is straightforward. [Check the Olight i5R EOS →](https://www.amazon.com/OLIGHT-Rechargeable-Tail-Switch-Flashlight-Emergency/dp/B09FZ19628/?tag=lightertorch-20)
+At 2.12 oz and 95.4 mm it's a comfortable pocket carry. Olight's proprietary charging on other models annoys people; this one is straightforward. [Check the Olight i5R EOS →](https://www.amazon.com/dp/B09FZ19628/?tag=lightertorch-20)
 
 ## 4. Streamlight MicroStream USB — Best Clip-On Utility Light
 
-A different shape of tool: a pen-thin 3.87-inch light with a **two-way pocket clip** that also grips a cap brim, turning it into an improvised headlamp. **250 lumens for 1.5 hours** on high, **50 lumens for 3.5 hours** on low, a 68 m beam, machined aluminum, and Streamlight's reputation for lights that survive being dropped on concrete by people who do that for a living.
+A different shape of tool: a pen-thin 3.87-inch light with a **two-way pocket clip** that also grips a cap brim, turning it into an improvised headlamp. [Streamlight rates it at **250 lumens for 1.5 hours** on high and **50 lumens for 3.5 hours** on low, with a 68 m beam](https://www.streamlight.com/products/detail/microstream-usb), in machined aluminum at 1.2 oz, and Streamlight's reputation for lights that survive being dropped on concrete by people who do that for a living.
 
-Be clear about the compromises before buying: it charges over **micro-USB**, not USB-C, via a bezel you pull open — an annoyance in 2026 — and it's rated **IPX4**, meaning splash resistance only. Don't take it swimming. If Streamlight's build quality is the appeal, we compared the brand against its rivals in [Olight vs Fenix vs Streamlight](/olight-vs-fenix-vs-streamlight/). [Check the Streamlight MicroStream →](https://www.amazon.com/s?k=streamlight+microstream+usb&tag=lightertorch-20)
+Be clear about the compromises before buying: it charges over **micro-USB**, not USB-C, behind a metal sleeve you slide forward — an annoyance in 2026 — and it's rated **IPX4**, meaning splash resistance only. Don't take it swimming. If Streamlight's build quality is the appeal, we compared the brand against its rivals in [Olight vs Fenix vs Streamlight](/olight-vs-fenix-vs-streamlight/). [Check the Streamlight MicroStream →](https://www.amazon.com/s?k=streamlight+microstream+usb&tag=lightertorch-20)
 
 ## What to Skip in This Price Band
 
