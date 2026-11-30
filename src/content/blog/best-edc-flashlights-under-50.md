@@ -8,7 +8,7 @@ categories: ['Buying Guides']
 tags: ['EDC flashlight', 'everyday carry', 'budget flashlight', 'pocket flashlight', '14500', '18650']
 ---
 
-**Quick answer:** Under $50 you can have a genuinely excellent pocket light — you just have to pick which compromise you want. Want the most light and runtime? The [Sofirn SC31 Pro](https://www.amazon.com/s?k=sofirn+sc31+pro&tag=lightertorch-20) (2,000 lumens, 18650, USB-C). Want something you'll actually forget is in your pocket? The [Wurkkos TS10 V2](https://www.amazon.com/s?k=wurkkos+ts10+v2&tag=lightertorch-20) (32 g, 90 CRI). Want zero menus and zero fuss? The [Olight i5R EOS](https://www.amazon.com/dp/B09FZ19628/?tag=lightertorch-20) (350 lumens, two modes, one button).
+**Quick answer:** Under $50 you can have a genuinely excellent pocket light — you just have to pick which compromise you want. Want the most light and runtime? The [Sofirn SC31 Pro](https://www.amazon.com/dp/B0HCB9ZNB1/?tag=lightertorch-20) (2,000 lumens, 18650, USB-C). Want something you'll actually forget is in your pocket? The [Wurkkos TS10 V2](https://www.amazon.com/s?k=wurkkos+ts10+v2&tag=lightertorch-20) (32 g, 90 CRI). Want zero menus and zero fuss? The [Olight i5R EOS](https://www.amazon.com/dp/B09FZ19628/?tag=lightertorch-20) (350 lumens, two modes, one button).
 
 The sub-$50 band changed more than any other over the last few years. Onboard USB-C charging, 90+ CRI emitters, and IP68 sealing all used to be $80+ features; today they're routine at half that. What you're still paying up for above $50 is beam quality at distance, warranty support, and machining polish — not raw capability. We break that trade-off down in detail in [$20 vs $100 flashlight](/20-vs-100-dollar-flashlight/).
 
@@ -41,7 +41,7 @@ This is the light the enthusiast forums have defaulted to for years, and the rea
 
 The runtime numbers are what actually matter for carry. Turbo is a party trick that thermally steps down within minutes; the useful figures are **900 lumens for roughly 2 hours 10 minutes** on High and **300 lumens for about 5 hours 50 minutes** on Medium. That medium mode is more light than most people ever need and it lasts an evening — the same logic we apply in the [power outage kit guide](/best-flashlights-for-power-outages/).
 
-The cost is bulk. An 18650 tube at ~4.6 inches rides fine in a jacket or bag, less happily in jeans. And Anduril will confuse anyone who doesn't want to learn it. [Check the Sofirn SC31 Pro →](https://www.amazon.com/s?k=sofirn+sc31+pro&tag=lightertorch-20)
+The cost is bulk. An 18650 tube at ~4.6 inches rides fine in a jacket or bag, less happily in jeans. And Anduril will confuse anyone who doesn't want to learn it. [Check the Sofirn SC31 Pro →](https://www.amazon.com/dp/B0HCB9ZNB1/?tag=lightertorch-20)
 
 ## 2. Wurkkos TS10 V2 — Best If You Want to Forget It's There
 
@@ -63,7 +63,7 @@ At 2.12 oz and 95.4 mm it's a comfortable pocket carry. Olight's proprietary cha
 
 A different shape of tool: a pen-thin 3.87-inch light with a **two-way pocket clip** that also grips a cap brim, turning it into an improvised headlamp. [Streamlight rates it at **250 lumens for 1.5 hours** on high and **50 lumens for 3.5 hours** on low, with a 68 m beam](https://www.streamlight.com/products/detail/microstream-usb), in machined aluminum at 1.2 oz, and Streamlight's reputation for lights that survive being dropped on concrete by people who do that for a living.
 
-Be clear about the compromises before buying: it charges over **micro-USB**, not USB-C, behind a metal sleeve you slide forward — an annoyance in 2026 — and it's rated **IPX4**, meaning splash resistance only. Don't take it swimming. If Streamlight's build quality is the appeal, we compared the brand against its rivals in [Olight vs Fenix vs Streamlight](/olight-vs-fenix-vs-streamlight/). [Check the Streamlight MicroStream →](https://www.amazon.com/s?k=streamlight+microstream+usb&tag=lightertorch-20)
+Be clear about the compromises before buying: it charges over **micro-USB**, not USB-C, behind a metal sleeve you slide forward — an annoyance in 2026 — and it's rated **IPX4**, meaning splash resistance only. Don't take it swimming. If Streamlight's build quality is the appeal, we compared the brand against its rivals in [Olight vs Fenix vs Streamlight](/olight-vs-fenix-vs-streamlight/). [Check the Streamlight MicroStream →](https://www.amazon.com/dp/B077BHV22W/?tag=lightertorch-20)
 
 ## What to Skip in This Price Band
 

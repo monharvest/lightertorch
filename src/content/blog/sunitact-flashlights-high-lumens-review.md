@@ -2,7 +2,7 @@
 title: 'Sunitact Flashlight Review: The 990,000-Lumen Claim Is Fake'
 description: 'Sunitact ST1476 review: Amazon still sells this zoomable XHP70.2 light. The 20,000–990,000 lumen claims are not real. What it is, and what to buy instead.'
 pubDate: '2025-03-31'
-updatedDate: '2026-09-27'
+updatedDate: '2026-11-30'
 heroImage: '/uploads/2025/03/image.jpeg'
 categories: ['Buying Guides']
 tags: ['sunitact flashlight', 'high lumens flashlight', 'amazon flashlight']
@@ -35,15 +35,15 @@ We have not run this light on an integrating sphere. We do not need to, because 
 
 [Cree’s own XHP70.2 table](https://www.cree-led.com/products/leds/xlamp/xhp/) lists a **maximum of 4,124 lumens** at about 29 W. That is the chip on a lab board, not a $22 flashlight after heat, optics, and a cheap driver. A 20,000-lumen claim is roughly **5×** that ceiling. A 990,000-lumen claim is stadium-floodlight territory.
 
-For scale, ANSI-rated lights we cover elsewhere:
+Under ANSI/PLATO FL1, lumens are measured in an integrating sphere, and beam distance is where the light drops to 0.25 lux ([Streamlight's summary of the standard](https://www.streamlight.com/docs/default-source/ansi-documents/ansi-pres.pdf)). For scale, ANSI-rated lights we cover elsewhere:
 
 | Light | Claimed / rated output | What the number means |
 |---|---|---|
 | Sunitact ST1476 | 20,000 lm (was 990,000) | Marketing copy, not ANSI FL1 |
-| [Fenix PD36R V2.0](https://www.amazon.com/s?k=fenix+pd36r&tag=lightertorch-20) | 1,700 lm | Measured, with a published step-down |
-| [Olight Javelot Turbo 2](/what-is-the-best-long-range-flashlight/) | 1,800 lm / 1,500 m | A real thrower; still nowhere near 20,000 lm |
+| [Fenix PD36R V2.0](https://www.amazon.com/s?k=fenix+pd36r&tag=lightertorch-20) | 1,700 lm | Measured, with a published step-down ([Fenix specs](https://www.fenixlighting.com/products/fenix-pd36r-rechargeable-flashlight)) |
+| [Olight Javelot Turbo 2](/what-is-the-best-long-range-flashlight/) | 1,800 lm / 1,500 m | A real thrower; still nowhere near 20,000 lm ([Olight](https://www.olight.com/news/olight-showcases-groundbreaking-innovations-at-iwa-outdoorclassics-2025-1)) |
 
-The 5,000 ft beam is the same problem. That is about **1,500 m**. That is exactly what the Olight Javelot Turbo 2 in our [long-range guide](/what-is-the-best-long-range-flashlight/) is rated for, and it takes a dedicated 63 mm reflector and roughly 577,000 cd to get there. A zoomable $22 host does not do that.
+The 5,000 ft beam is the same problem. That is about **1,500 m**. That is exactly what the Olight Javelot Turbo 2 in our [long-range guide](/what-is-the-best-long-range-flashlight/) is rated for, and it takes a dedicated 63 mm reflector and roughly 577,000 cd to get there ([Olight's manual](https://files.batteryjunction.com/frontend/files/olight/usermanual/OLIGHT-JAVELOT-TURBO-2-OPT-UserManual.pdf) lists 576,715 cd). Under the FL1 formula, a 1,524 m (5,000 ft) beam needs about 580,000 cd. A zoomable $22 host does not do that.
 
 If you want the lumen math, start with [how many lumens a flashlight should have](/how-many-lumens-should-flashlight-have-2/) and [lumens vs candela vs beam distance](/lumens-vs-candela-vs-beam-distance/).
 

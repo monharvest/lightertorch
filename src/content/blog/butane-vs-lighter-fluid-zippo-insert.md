@@ -61,7 +61,7 @@ Zippo rates the Single Torch at "up to 100 5-second ignitions per fill" from a 0
 
 A torch flame is hotter, narrower, and genuinely wind-resistant — it will relight a cigar in a breeze that defeats a soft flame. It is also the wrong tool for some jobs: too aggressive for lighting a pipe properly, and it will scorch what a soft flame would simply light.
 
-The classic wick flame is not defenceless, either. The chimney design is the original windproofing and it works. And it stays lit — a torch cuts out the instant you release the button.
+The classic wick flame is not defenseless, either. The chimney design is the original windproofing and it works. And it stays lit — a torch cuts out the instant you release the button.
 
 ### Cold and altitude
 
