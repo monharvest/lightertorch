@@ -16,6 +16,10 @@ function rehypeAffiliateLinks() {
 			if (typeof href === 'string' && (href.includes('amazon.com') || href.includes('amzn.to'))) {
 				node.properties.rel = ['sponsored', 'nofollow', 'noopener'];
 				node.properties.target = '_blank';
+			} else if (typeof href === 'string' && /^https?:\/\//i.test(href) && !href.includes('lightertorch.com')) {
+				// Other outside links (maker pages, sources): new tab, normal link.
+				node.properties.target = '_blank';
+				node.properties.rel = ['noopener'];
 			}
 		}
 		for (const child of node.children ?? []) visit(child);
