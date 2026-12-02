@@ -28,14 +28,14 @@ If yours is a Zippo, stop here and read the [Zippo repair guide](/zippo-repairs-
 
 ### Problem 1: Sparks, but no flame (the air-lock)
 
-This is the classic. Butane tanks hold pressurised liquid fuel, and any air trapped in the tank sits at the top, right where the valve draws from. The lighter feels heavy, the piezo clicks, the spark is fine — and nothing burns, because the valve is releasing air.
+This is the classic. Butane tanks hold pressurized liquid fuel, and any air trapped in the tank sits at the top, right where the valve draws from. The lighter feels heavy, the piezo clicks, the spark is fine — and nothing burns, because the valve is releasing air.
 
 **The fix — bleed and refill properly:**
 
 1. Turn the flame adjuster to its **lowest** setting.
 2. Hold the lighter away from your face and press the refill valve on the bottom with a small flathead screwdriver or a ballpoint pen tip. You'll hear a hiss. **Keep pressing until it stops completely** — that's fuel and air both gone. Do this outdoors or by an open window.
 3. Now refill: hold the lighter **upside down** so the valve points up, hold the [butane can](https://www.amazon.com/s?k=butane+refill+5x+refined&tag=lightertorch-20) **inverted** above it, seat the nozzle squarely on the valve and press firmly for 4–5 seconds. The can must be upside down — that's what delivers liquid butane instead of vapor.
-4. **Wait two to three minutes.** Refilling chills the tank sharply, and cold butane won't vaporise properly. Lighting it immediately is why people conclude the refill "didn't work" and bleed it all over again.
+4. **Wait two to three minutes.** Refilling chills the tank sharply, and cold butane won't vaporize properly. Lighting it immediately is why people conclude the refill "didn't work" and bleed it all over again.
 5. Turn the flame adjuster back up gradually.
 
 Zippo publishes the same routine for its own butane inserts: [purge, refill in 5–6 second bursts, and wait at least two minutes](https://kb.zippo.com/butane-lighter-inserts).
@@ -65,7 +65,7 @@ On a flint-wheel refillable, the flint is a consumable. Unscrew the retaining sc
 
 This isn't a fault. **Butane boils at about −0.5 °C (31 °F)** ([PubChem](https://pubchem.ncbi.nlm.nih.gov/compound/Butane)), and below roughly 4 °C (40 °F) it stops generating enough vapor pressure to feed the jet. Warm the lighter in a closed fist or an inside pocket for a minute and it will light. (Disposable BICs run on [isobutane](https://nam.bic.com/en-us/lighter-frequently-asked-questions), which boils at about −12 °C / 11 °F, so they keep working in much colder weather than an n-butane refillable.)
 
-If you need reliable cold-weather ignition, the fix is a different tool rather than a repair: an [electric arc lighter](https://www.amazon.com/s?k=electric+arc+lighter+rechargeable&tag=lightertorch-20) has no fuel to vaporise, so cold doesn't stop it sparking (its battery does run down faster in freezing weather, like any lithium cell). See our [best arc lighters guide](/best-arc-lighters-for-camping/).
+If you need reliable cold-weather ignition, the fix is a different tool rather than a repair: an [electric arc lighter](https://www.amazon.com/s?k=electric+arc+lighter+rechargeable&tag=lightertorch-20) has no fuel to vaporize, so cold doesn't stop it sparking (its battery does run down faster in freezing weather, like any lithium cell). See our [best arc lighters guide](/best-arc-lighters-for-camping/).
 
 ### Problem 5: Flame too tall, or won't turn down
 
@@ -73,7 +73,7 @@ The adjuster wheel — usually marked with a **+/−** or a tortoise-and-hare �
 
 ## Disposable Lighters: When to Stop
 
-A BIC-style disposable is designed as a sealed unit. The flint sits under a crimped metal hood, the tank has no fill valve, and both are meant to run out together. You can pry the hood off and get to the flint, and plenty of people do — but you're working millimeters from a pressurised butane tank with hand tools, for a lighter worth about a dollar.
+A BIC-style disposable is designed as a sealed unit. The flint sits under a crimped metal hood, the tank has no fill valve, and both are meant to run out together. You can pry the hood off and get to the flint, and plenty of people do — but you're working millimeters from a pressurized butane tank with hand tools, for a lighter worth about a dollar.
 
 The one thing genuinely worth knowing: if a new disposable feels stiff and sparks poorly, that's the **child-guard band** over the wheel doing its job, not a fault. Push harder with the pad of your thumb rather than the tip.
 
@@ -112,6 +112,6 @@ For how long a tankful should actually last before any of this becomes relevant,
 
 **How do I fix a lighter with a weak flame?** Clear the jet with compressed air, not a pin. Then check the flame adjuster hasn't drifted to minimum.
 
-**Is it worth repairing a disposable lighter?** No. The flint sits under a crimped hood next to a sealed pressurised tank, and the lighter costs about a dollar. Repair refillables; replace disposables.
+**Is it worth repairing a disposable lighter?** No. The flint sits under a crimped hood next to a sealed pressurized tank, and the lighter costs about a dollar. Repair refillables; replace disposables.
 
 **Why does my lighter only work indoors?** n-Butane boils near freezing, so below about 40 °F a refillable butane lighter doesn't have enough vapor pressure to feed the jet (isobutane disposables like BIC hold out to around 11 °F). Warm it in your hand, or switch to an arc lighter for cold weather.

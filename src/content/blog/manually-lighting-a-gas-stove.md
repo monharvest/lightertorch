@@ -21,7 +21,7 @@ Assuming the air is clear, take thirty seconds over these:
 - **Confirm every knob is in the OFF position.** If a burner has been quietly releasing gas, you need to clear the room before adding a flame.
 - **Ventilate.** Open a window or run the hood fan. Manual lighting often involves a couple of failed attempts, and each one releases unburnt gas.
 - **Have your light source ready and lit before you touch the knob.** Fumbling for a match with gas flowing is exactly the sequence that causes flare-ups.
-- **Tie back long hair, roll up loose sleeves, and take off dangling jewellery.** The flame comes up faster than people expect.
+- **Tie back long hair, roll up loose sleeves, and take off dangling jewelry.** The flame comes up faster than people expect.
 - **Know where your fire extinguisher is.** A kitchen-rated (Class K or ABC) extinguisher within reach of the stove is basic sense, outage or not.
 
 ## What to Light It With

@@ -1,6 +1,6 @@
 ---
-title: "Why Does a Lighter Shock You? Is It Dangerous? (4 Causes)"
-description: "A lighter's piezo zap is 10,000+ volts but lasts microseconds, so it stings without harming you. The 4 causes, and the one that needs fixing: your stove."
+title: "Why Does My Lighter Shock Me? 4 Causes & How to Stop It"
+description: "The zap is 10,000+ volts but lasts microseconds, so it stings without hurting you. The 4 reasons, when it means the lighter is broken, and the fix."
 pubDate: '2021-05-21'
 updatedDate: '2026-10-11'
 heroImage: '/uploads/2026/11/lighter-static-zap-fingertip.webp'

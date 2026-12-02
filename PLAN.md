@@ -1133,3 +1133,17 @@ ranks 6.1 with 989 impressions but only 3 clicks, so this pass is title/meta plu
 - /sunitact-flashlights-high-lumens-review/ sources pass: added Streamlight's ANSI/PLATO FL1 summary (integrating sphere, 0.25 lux beam distance), Fenix PD36R V2.0 product page (1,700 lm, step-down), Olight's Javelot Turbo 2 announcement (1,800 lm / 1,500 m) and the Olight manual (576,715 cd, FL1); FL1 formula line (1,524 m needs ~580,000 cd). Cree XHP70.2 4,124 lm / 29 W re-verified. updatedDate 2026-11-30.
 - Lighter refill guides and Q&A pages: US spelling recheck (1 fix: "defenceless" -> "defenseless" on /butane-vs-lighter-fluid-zippo-insert/); 32 internal links on 15 lighter pages all return 200.
 - Ubersuggest and dashboard status reported separately; the dashboard at localhost:3000 is down.
+
+## 2026-12-02 — CTR titles for three high-ranking posts
+
+- Branch `ctr-titles-2026-12-02` (worktree, from origin/master at cbac996). GSC Nov 2–29 (dashboard
+  snapshot): /lighter-cause-a-shock/ pos 4.5, 683 impr, 5 clicks; /voltage-in-a-gas-lighter/ pos 6.5,
+  349 impr, 0 clicks; /a-gas-lighter-last-how-long/ pos 8.8, 323 impr, 1 click. The volts and BIC titles
+  gave the whole answer away ("10,000–20,000 V", "3,000 Lights, No Expiry"), so searchers had no reason to click.
+- New titles (also the H1): "Why Does My Lighter Shock Me? 4 Causes & How to Stop It"; "How Many Volts Is a
+  Lighter Spark? Why It Can't Hurt You"; "How Long Does a BIC Lighter Last? (And Do Lighters Expire?)".
+  New descriptions keep the answer but point at what the page adds. No `updatedDate` change (no body change).
+- US spelling: the Nov 16 sweep missed -ise verbs: pressurised (7), vaporise/vaporising (3) on 4 posts,
+  plus "jewellery" on /manually-lighting-a-gas-stove/. Repo now has 0 hits.
+- Per-page GSC queries weren't available (the dashboard snapshot keeps only the site's top 25 queries).
+- **Recheck ~2026-12-30:** clicks and CTR for the three URLs against the numbers above.

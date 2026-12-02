@@ -1,6 +1,6 @@
 ---
-title: 'How Many Volts Is a Gas Lighter? (10,000–20,000 V)'
-description: "A gas lighter's piezo spark is about 10,000–20,000 volts, yet it can't hurt you: it lasts microseconds and carries almost no energy. Where it comes from."
+title: "How Many Volts Is a Lighter Spark? Why It Can't Hurt You"
+description: "Roughly 10,000–20,000 volts, worked out from the spark's gap. Why that much voltage can't hurt you, and why a shock from a gas stove is different."
 pubDate: '2021-05-21'
 updatedDate: '2026-10-11'
 heroImage: '/uploads/2026/08/gas-lighter-piezo-spark-closeup.webp'

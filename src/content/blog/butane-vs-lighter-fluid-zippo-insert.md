@@ -16,7 +16,7 @@ The insert is the metal chassis that lifts out of your Zippo case. The case is j
 
 [Zippo's lifetime guarantee](https://kb.zippo.com/warranty-repair) is the single best reason to own one. Send in a mechanically broken lighter from any decade and Zippo repairs it free — the policy we cover in full in our [Zippo repair guide](/zippo-repairs-how-to-take-care-of-your-zippo-lighter-and-find-replacement-parts/).
 
-That guarantee does not extend to the butane inserts. [Zippo's own product page for the Single Torch insert](https://zippo.com/products/single-torch-butane-lighter-insert) states it is "backed by a two-year Zippo warranty." The lifetime promise stays with the **case and its standard wick mechanism**; the pressurised butane unit is a separate two-year product.
+That guarantee does not extend to the butane inserts. [Zippo's own product page for the Single Torch insert](https://zippo.com/products/single-torch-butane-lighter-insert) states it is "backed by a two-year Zippo warranty." The lifetime promise stays with the **case and its standard wick mechanism**; the pressurized butane unit is a separate two-year product.
 
 This is the trade almost every "best Zippo insert" listicle skips. You are swapping a lifetime-repairable mechanism for a sealed gas unit with a fixed warranty window. Sometimes that is the right call. It should be a decision, not a surprise.
 
@@ -65,7 +65,7 @@ The classic wick flame is not defenseless, either. The chimney design is the ori
 
 ### Cold and altitude
 
-Butane struggles in cold (it stops vaporising properly near its boiling point around −0.5 °C) and its output shifts with altitude, which is why the flame-height screw exists. Naphtha is far less temperature-sensitive. For genuinely cold-weather use, the standard insert is the more reliable of the two — or skip the flame entirely, as we argue in [Zippo vs BIC vs arc lighter](/zippo-vs-bic-vs-arc-lighter/).
+Butane struggles in cold (it stops vaporizing properly near its boiling point around −0.5 °C) and its output shifts with altitude, which is why the flame-height screw exists. Naphtha is far less temperature-sensitive. For genuinely cold-weather use, the standard insert is the more reliable of the two — or skip the flame entirely, as we argue in [Zippo vs BIC vs arc lighter](/zippo-vs-bic-vs-arc-lighter/).
 
 ### Fuel cost and availability
 
@@ -107,7 +107,7 @@ Two more causes worth ruling out: **unrefined butane** clogging the valve (use Z
 
 **Does Zippo make a torch lighter?** Yes, as an insert. Zippo's torch lighter is the Single or Double Torch butane insert, which drops into a classic Zippo case in place of the wick insert and gives a blue jet flame. It carries a two-year warranty rather than the lifetime guarantee, and it won't fit Slim, Armor or 1935 Replica cases.
 
-**Can I put butane in a standard Zippo insert?** No. The standard insert is an open cotton reservoir designed for naphtha — it cannot hold pressurised gas. Butane requires the dedicated pressurised insert. Improvising here is a genuine safety risk.
+**Can I put butane in a standard Zippo insert?** No. The standard insert is an open cotton reservoir designed for naphtha — it cannot hold pressurized gas. Butane requires the dedicated pressurized insert. Improvising here is a genuine safety risk.
 
 **Does the butane insert void my Zippo's lifetime guarantee?** No. The guarantee covers the case and its standard mechanism, and inserts are consumable parts — swapping one changes nothing about the case's coverage. But the butane insert itself carries only a two-year warranty, so the swapped-in part is not lifetime-covered.
 

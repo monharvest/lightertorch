@@ -1,6 +1,6 @@
 ---
-title: 'How Long Does a BIC Lighter Last? (3,000 Lights, No Expiry)'
-description: "A full-size BIC is rated for about 3,000 lights: roughly five months for a daily smoker, years for occasional use. Lighters don't expire. Here's what wears out."
+title: "How Long Does a BIC Lighter Last? (And Do Lighters Expire?)"
+description: "BIC rates a full-size lighter for about 3,000 lights, roughly five months for a pack-a-day smoker. How long one keeps in a drawer, and what wears out first."
 pubDate: '2021-05-21'
 updatedDate: '2026-10-11'
 heroImage: '/uploads/2026/08/disposable-lighters-fuel-levels-row.webp'
@@ -67,14 +67,14 @@ An [arc lighter](https://www.amazon.com/s?k=electric+arc+lighter+rechargeable&ta
 
 - **Holding the flame lit.** This is the big one. Every extra second burns fuel you can't get back, and on a disposable the metal hood gets genuinely hot, so keep each light short rather than holding it burning. Long burns are both the fastest way to drain a lighter and the most common way people burn their thumb.
 - **Running the flame high.** If your lighter has an adjuster, a lower flame does the same job on most tasks and stretches the fuel noticeably.
-- **Heat.** A lighter left on a dashboard loses fuel far faster than one in a drawer, and a pressurised tank in direct sun is a genuine hazard — see [can a Zippo explode?](/can-a-zippo-explode/) for what actually goes wrong.
+- **Heat.** A lighter left on a dashboard loses fuel far faster than one in a drawer, and a pressurized tank in direct sun is a genuine hazard — see [can a Zippo explode?](/can-a-zippo-explode/) for what actually goes wrong.
 - **Cold, temporarily.** A lighter only works while its fuel is warm enough to boil. BIC fills its lighters with [pure isobutane](https://nam.bic.com/en-us/lighter-frequently-asked-questions), which boils at about **−12 °C (11 °F)** ([PubChem](https://pubchem.ncbi.nlm.nih.gov/compound/Isobutane)), so a BIC keeps lighting well below freezing and only fades as it nears that point. Lighters running on ordinary n-butane give up much sooner: it boils at **−0.5 °C (31 °F)** ([PubChem](https://pubchem.ncbi.nlm.nih.gov/compound/Butane)), and below roughly 40 °F it stops making enough vapor to light. Either way nothing is broken and no fuel is lost — warm it in a fist for a minute and it works again. More on that in [how to fix a lighter that won't light](/fixing-a-lighter/).
 
 ## Four Pieces of Advice You'll See That Are Wrong
 
 This article previously repeated some of these, so it's worth being blunt about them:
 
-**"You can refill a BIC and replace its flint."** You can't, in any practical sense. Disposables have no fill valve, and the flint sits under a crimped metal hood. People do pry them open, but you're working millimeters from a pressurised butane tank to save a dollar. Refillables are for refilling — see [filling up a gas lighter](/filling-up-a-gas-lighter/).
+**"You can refill a BIC and replace its flint."** You can't, in any practical sense. Disposables have no fill valve, and the flint sits under a crimped metal hood. People do pry them open, but you're working millimeters from a pressurized butane tank to save a dollar. Refillables are for refilling — see [filling up a gas lighter](/filling-up-a-gas-lighter/).
 
 **"A Zippo runs on gasoline, kerosene or diesel."** Don't. Zippo specifies naphtha-based lighter fluid. Kerosene and diesel won't wick properly and will foul the wick and reek; gasoline has a far lower flash point and a vapor that behaves very differently in an open-wick lighter. Use the correct fluid — it costs a few dollars.
 
@@ -104,6 +104,6 @@ Curious what's actually inside the thing? [Inside a gas lighter](/inside-of-a-ga
 
 **Can you refill a BIC lighter?** Not practically. There's no fill valve and the flint is under a crimped hood. Buy a refillable butane lighter if you want to refill.
 
-**Why won't my lighter light even though it's full?** Usually cold — the fuel stops vaporising (around 40 °F for n-butane refillables, about 11 °F for the isobutane in a BIC), so warm it in your hand. On a refillable, it's more often air trapped in the tank, which needs bleeding before a refill.
+**Why won't my lighter light even though it's full?** Usually cold — the fuel stops vaporizing (around 40 °F for n-butane refillables, about 11 °F for the isobutane in a BIC), so warm it in your hand. On a refillable, it's more often air trapped in the tank, which needs bleeding before a refill.
 
 **Does the flame size affect how long a lighter lasts?** Yes, substantially. A high flame burns through fuel much faster than a low one and rarely does the job any better.
