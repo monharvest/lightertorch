@@ -1147,3 +1147,13 @@ ranks 6.1 with 989 impressions but only 3 clicks, so this pass is title/meta plu
   plus "jewellery" on /manually-lighting-a-gas-stove/. Repo now has 0 hits.
 - Per-page GSC queries weren't available (the dashboard snapshot keeps only the site's top 25 queries).
 - **Recheck ~2026-12-30:** clicks and CTR for the three URLs against the numbers above.
+
+## 2026-12-03 — Thursday session log
+
+- Branch `session-2026-12-03` (from master = origin/master at 69bb4c2). Not pushed.
+- Holiday recheck (Amazon US, ZIP 10001, box browser): Acebeam TAC 2AA `B0DCMHQBKQ` (roundup budget pick) now delivers Dec 14–16 (ships from Amazon, sold by ACEBEAM), so it arrives before Christmas and stays; no swap. Other TAC 2AA ASINs `B0DHTN71NK` (Dec 11–15) and `B0DGJWRN6L` (1400 lm, Dec 13–17) are fallbacks. Spare budget/AA candidates if needed: Nitecore MT2A Pro `B0CMX9VGP3` (NITECORE Store, only 14 left, Dec 7–8), Fenix LD22 V2.0 `B0HGNZ2PRQ` (Lumen Tactical, Dec 10). Fenix E20 V2 has no buy box.
+- Ubersuggest (rank update Nov 28): On-Page SEO 99, 3 issues; organic keywords 328 (+24.2%), traffic 184 (+50.8%), backlinks 227, DA 7. Tracked: "what is inside lighters" #51, "best distance flashlight" #53, "brightest budget flashlight" #41 (Nov 21); 3 unconfirmed.
+- Keyword Ideas "flashlight for power outage": seed 9.9K/SD 29; best flashlight for power outage 260/SD 36; power outage flashlights 140/SD 21; plug in flashlight for power outage 50/SD 23; what to use for light when power goes out 30; flashlight that comes on when power goes out 10. Free search limit hit on the second search.
+- /best-flashlights-for-power-outages/: new section "Extra: plug-in lights that switch on when the power fails" (Energizer maker page: 40 lm, ~3 h, 30 m, ANSI FL1, ~12 h recharge), new FAQ "Is there a flashlight that turns on when the power goes out?", checklist line. No Amazon link for it: Energizer auto-on `B07PHQF4HY` is "Only 1 left" and delivers Dec 29–Jan 14; `B0768BZNZP` is unavailable. Recheck in January. updatedDate 2026-12-03. Build OK, 51 pages.
+- Dashboard localhost:3000 down again.
+

@@ -2,7 +2,7 @@
 title: 'Best Flashlights for Power Outages: Blackout Kit (2026)'
 description: "The best flashlights, lanterns and headlamps for power outages and winter storms, picked for runtime, plus the battery plan that keeps them going."
 pubDate: '2026-08-02'
-updatedDate: '2026-11-02'
+updatedDate: '2026-12-03'
 heroImage: '/uploads/2026/08/power-outage-blackout-lantern-kit.webp'
 categories: ['Buying Guides', 'Safety Tips']
 tags: ['power outage', 'winter storm', 'hurricane season', 'emergency flashlight', 'blackout kit', 'emergency preparedness']
@@ -40,6 +40,10 @@ The most underrated outage tool. Cooking on a camp stove, taping windows, checki
 
 For everything outside the house: downed branches, the breaker panel, signaling, walking a dark street. This is where our usual advice applies — see [things to look for in a good LED flashlight](/how-many-lumens-should-flashlight-have-2/#what-else-to-look-for-besides-lumens) — but for storms, weight **waterproofing (IPX7+)** and a **low mode with 100+ hour runtime** over maximum lumens. Our pick is the same light we recommend everywhere: the [Fenix PD36R V2.0](https://www.amazon.com/dp/B0H73HZH2Y/?tag=lightertorch-20): 1,700 lumens when you need power, and [up to 482 hours on its 5-lumen Eco mode or 50 hours on 50-lumen Low](https://help.fenix-store.com/en-US/fenix-pd36r-v20-reference-manual-and-specifications-8113488) when you need endurance, IP68, USB-C. One outage detail from Fenix's manual: only Eco works while the light is charging, so charge it before the storm, not during. If you'd rather not depend on charging at all, the [Streamlight PolyTac](https://www.amazon.com/dp/B001S0IN46/?tag=lightertorch-20) runs on two included lithium cells, is IPX7 waterproof and puts out 600 lumens.
 
+### Extra: plug-in lights that switch on when the power fails
+
+A plug-in emergency flashlight sits in a wall outlet like a night light, keeps its own battery charged, and turns on by itself when the power goes out (as long as its switch is left on), so nobody has to hunt for a flashlight in the dark. Energizer's compact rechargeable model is a typical example: [40 lumens, about 3 hours of runtime and a 30 m beam (ANSI FL1), with a full recharge in about 12 hours](https://energizer.com/product/lighting/flashlights-lighting/rechargeable-flashlight/), and a retractable plug so it works as a small handheld once you pull it out of the wall. Put one in the hallway, by the stairs and next to the bedroom door. Treat these as the way to find the real kit, not as the kit: 40 lumens for three hours won't carry you through a long outage.
+
 ## The Battery Strategy (This Is the Part People Get Wrong)
 
 | Approach | Strength | Weakness | Role in the kit |
@@ -66,6 +70,7 @@ Candles are a real fire risk in an outage: the National Candle Association, citi
 - [ ] Arc lighter or fresh BIC for the stove
 - [ ] A flashlight in the car, too ([Ready.gov's winter car kit](https://www.ready.gov/winter-weather) includes one)
 - [ ] Battery-backed carbon monoxide detector on every level
+- [ ] Optional: a plug-in auto-on light in the hallway or by the stairs
 - [ ] Everything in ONE labeled box the whole family can find in the dark
 
 ## FAQ
@@ -77,6 +82,8 @@ Candles are a real fire risk in an outage: the National Candle Association, citi
 **Should I buy a generator instead?** Different problem. A generator runs the fridge; you still need portable light in every room and pocket. Build the light kit first — it costs a tenth as much.
 
 **What's the best flashlight for a winter storm power outage?** One with a long low mode and batteries you can keep charged or stocked. Our pick is the [Fenix PD36R V2.0](https://www.amazon.com/dp/B0H73HZH2Y/?tag=lightertorch-20), with up to 482 hours on Eco. Add a lantern for the room and a headlamp per person, because a winter outage can last several days.
+
+**Is there a flashlight that turns on when the power goes out?** Yes. Plug-in emergency flashlights stay in a wall outlet, keep their battery charged and switch on by themselves in a power failure, as long as the switch is left on. They're dim and short-running (Energizer's is rated 40 lumens for about 3 hours), so use them to get to your main lights; more in [plug-in lights](#extra-plug-in-lights-that-switch-on-when-the-power-fails) above.
 
 **How many flashlights do I need for a power outage?** At least one per person, which is [Ready.gov's advice](https://www.ready.gov/power-outages), plus a lantern for each room you'll actually use and one light in the car.
 
